@@ -14,8 +14,8 @@ export default function Hero() {
             />
         </div>
 
-        <h2 className="text-xl font-display font-bold text-dark text-gray-900 mb-1" style={{ fontFamily: '"Space Grotesk", sans-serif' }}>Front-End Developer</h2>
-        <p className="text-sm text-gray-600">Portfolio</p>
+        <h2 className="text-xl font-display font-bold text-dark text-gray-900 mb-1" style={{ fontFamily: '"Space Grotesk", sans-serif' }}>Elvin Necefov</h2>
+        <p className="text-sm text-gray-600">Front-End Developer</p>
     </div>
   );
 }
