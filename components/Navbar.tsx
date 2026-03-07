@@ -33,7 +33,7 @@ export default function Navbar() {
                         <li key={item.id}>
                             <Link 
                                 href={item.href} 
-                                className={`flex items-center space-x-3 px-4 py-3 rounded-lg transition-all duration-300 whitespace-nowrap cursor-pointer ${isActive ? "bg-blue-500 text-white shadow-md" : "text-gray-700 hover:bg-gray-100"}`}>
+                                className={`flex items-center space-x-3 px-4 py-3 rounded-lg transition-all duration-300 whitespace-nowrap cursor-pointer ${isActive ? "bg-emerald-500 text-white shadow-md" : "text-gray-700 hover:bg-gray-100"}`}>
                                 <i className="text-xl w-6 h-6 flex items-center justify-center">{item.icon}</i>
                                 <span className="font-medium text-sm">{item.label}</span>
                             </Link>
