@@ -5,8 +5,6 @@ import { FiSmartphone } from "react-icons/fi";
 import { IoMdRocket } from "react-icons/io";
 
 
-
-
 export default function Home() {
 
   const allTechnology = [
